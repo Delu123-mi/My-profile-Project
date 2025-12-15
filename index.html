@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Profile</title>
+    <!-- Link to simple CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 1. Name (Heading) -->
+        <h1>Hermela G/Egziabher</h1>
+        
+        <!-- 2. Bio Paragraph -->
+        <p>I'm a Computer Science and Engineering student at ASTU. I'm passionate about learning web development and always eager to learn new technologies. I enjoy building simple projects and exploring how websites work.</p>
+        
+        <!-- 3. Image -->
+       <img src="https://i.pinimg.com/736x/f3/23/44/f3234429e9716df146ea780f192b1692.jpg" 
+            alt="Hermela" 
+            class="profile-image"
+            id="profileImg"
+            > 
+        <!-- 4. Contact Form -->
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <div>
+                <label>Your Name:</label>
+                <input type="text" id="visitorName" placeholder="Enter your name">
+            </div>
+            
+            <div>
+                <label>Your Email:</label>
+                <input type="email" id="visitorEmail" placeholder="Enter your email">
+            </div>
+            
+            <div>
+                <label>Your Message:</label>
+                <textarea id="visitorMessage" rows="4" placeholder="Type your message..."></textarea>
+            </div>
+            
+            <button type="submit">Send Message</button>
+        </form>
+        
+        <!-- Footer -->
+        <footer>
+            <p>© <span id="currentYear"></span> My Personal Profile</p>
+        </footer>
+    </div>
+    
+    <!-- Link to simple JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
